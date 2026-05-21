@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Cotización</title>
+
+<link rel="stylesheet"
+href="estilos.css">
+
+</head>
+
+<body>
+
+<h1>COTIZACIÓN DE SERVICIOS TIC</h1>
+
+<a href="index.html">
+
+Volver al inicio
+
+</a>
+
+<hr>
+
+<h2>
+
+Seleccione un servicio
+
+</h2>
+
+<select id="producto">
+
+<option value="5000">
+
+Desarrollo de páginas web
+
+</option>
+
+<option value="800">
+
+Mantenimiento preventivo y correctivo
+
+</option>
+
+<option value="1500">
+
+Instalación y configuración de redes
+
+</option>
+
+<option value="600">
+
+Soporte técnico remoto
+
+</option>
+
+<option value="1200">
+
+Respaldo y seguridad de información
+
+</option>
+
+</select>
+
+<br><br>
+
+<label>
+
+Cantidad:
+
+</label>
+
+<input type="number"
+id="cantidad"
+value="1">
+
+<br><br>
+
+<button onclick="cotizar()">
+
+Calcular Cotización
+
+</button>
+
+<h2 id="resultado">
+
+</h2>
+
+<script src="script.js">
+
+</script>
+
+</body>
+
+</html>
